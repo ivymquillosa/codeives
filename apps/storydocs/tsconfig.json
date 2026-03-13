@@ -1,0 +1,13 @@
+{
+  "extends": "@stack/typescript-config/react-app.json",
+  "include": ["."],
+  "exclude": ["dist", "build", "node_modules"],
+  "compilerOptions": {
+    "strictNullChecks": true,
+    "baseUrl": "../../",
+    "paths": {
+      "@stack/base-ui/*": ["packages/base-ui/src/*"],
+      "@stack/cn": ["shared/cn/src"]
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "name": "storydocs",
+  "version": "0.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "storybook dev -p 6006",
+    "build": "storybook build --docs",
+    "preview-storybook": "serve storybook-static",
+    "clean": "rm -rf .turbo node_modules storybook-static",
+    "lint": "eslint ./stories/*.stories.tsx --max-warnings 0"
+  },
+  "dependencies": {
+    "@stack/base-ui": "workspace:*",
+    "@stack/blocks": "workspace:*",
+    "lucide-react": "^0.539.0",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4"
+  },
+  "devDependencies": {
+    "@stack/eslint-config": "workspace:*",
+    "@stack/tailwind-classes": "workspace:*",
+    "@stack/typescript-config": "workspace:*",
+    "@storybook/addon-links": "^10.2.17",
+    "@storybook/react": "^10.2.17",
+    "@storybook/react-vite": "^10.2.17",
+    "@tailwindcss/postcss": "^4.2.1",
+    "@vitejs/plugin-react": "^4.2.1",
+    "eslint": "^10.0.3",
+    "postcss": "^8.5.3",
+    "serve": "^14.2.1",
+    "storybook": "^10.2.17",
+    "tailwindcss": "^4.1.11",
+    "typescript": "5.5.4",
+    "vite": "^5.1.4",
+    "eslint-plugin-storybook": "10.2.17",
+    "@storybook/addon-docs": "^10.2.17"
+  }
+}

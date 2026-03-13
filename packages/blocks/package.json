@@ -1,0 +1,43 @@
+{
+  "name": "@stack/blocks",
+  "version": "0.0.0",
+  "type": "module",
+  "sideEffects": false,
+  "license": "MIT",
+  "exports": {
+    ".": "./src/index.ts",
+    "./login": "./src/login.tsx",
+    "./signup": "./src/signup.tsx"
+  },
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "lint": "eslint . --max-warnings 0",
+    "clean": "rm -rf .turbo node_modules dist"
+  },
+  "devDependencies": {
+    "@stack/eslint-config": "workspace:*",
+    "@stack/typescript-config": "workspace:*",
+    "@types/react": "^18.2.61",
+    "@types/react-dom": "^18.2.19",
+    "lucide-react": "^0.539.0",
+    "typescript": "5.5.4"
+  },
+  "peerDependencies": {
+    "@stack/cn": "workspace:*",
+    "class-variance-authority": "^0.7.1",
+    "lucide-react": ">=0.539.0",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "tailwindcss": "^4.1.11"
+  },
+  "dependencies": {
+    "@stack/base-ui": "workspace:*"
+  }
+}

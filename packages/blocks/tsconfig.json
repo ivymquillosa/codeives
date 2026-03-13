@@ -1,0 +1,12 @@
+{
+  "extends": "@stack/typescript-config/react-library.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@stack/cn": ["packages/cn/src"],
+      // "@stack/hooks": ["packages/hooks/src"]
+    }
+  },
+  "include": ["."],
+  "exclude": ["dist", "build", "node_modules"]
+}

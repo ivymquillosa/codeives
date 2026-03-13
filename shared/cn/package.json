@@ -1,0 +1,33 @@
+{
+  "name": "@stack/cn",
+  "version": "0.0.0",
+  "description": "A simple JavaScript utility for conditionally joining classNames together.",
+  "type": "module",
+  "sideEffects": false,
+  "license": "MIT",
+  "exports": {
+      ".": "./src/index.ts"
+  },
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "lint": "eslint . --max-warnings 0",
+    "clean": "rm -rf .turbo node_modules dist"
+  },
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "tailwind-merge": "^3.4.0"
+  },
+  "devDependencies": {
+    "@stack/eslint-config": "workspace:*",
+    "@stack/typescript-config": "workspace:*"
+  },
+  "peerDependencies": {
+    "tailwindcss": "^4.1.11"
+  }
+}
